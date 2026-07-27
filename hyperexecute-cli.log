@@ -1,0 +1,98 @@
+{"level":"debug","time":"2026-07-27T19:49:54.447+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-07-27T19:49:55.296+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.350} "}
+{"level":"info","time":"2026-07-27T19:49:55.297+0530","caller":"cmd/bin.go:163","msg":"Current binary version 0.2.319 is less than max upstream version 0.2.350."}
+{"level":"info","time":"2026-07-27T19:49:55.303+0530","caller":"updater/updater.go:63","msg":"Auto updating binary ..................."}
+{"level":"debug","time":"2026-07-27T19:49:55.305+0530","caller":"updater/updater.go:64","msg":"Download url: https://downloads.hyperexecute.cloud/hyperexecute/cli/0.2.350/windows/hyperexecute.exe"}
+{"level":"debug","time":"2026-07-27T19:50:02.803+0530","caller":"updater/updater.go:85","msg":"New binary downloaded successfully "}
+{"level":"info","time":"2026-07-27T19:50:02.806+0530","caller":"cmd/bin.go:175","msg":"Update successfully installed. Restarting the binary..."}
+{"level":"debug","time":"2026-07-27T19:50:05.402+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-07-27T19:50:05.403+0530","caller":"cmd/bin.go:146","msg":"Current binary version: 0.2.350, Environment: prod"}
+{"level":"debug","time":"2026-07-27T19:50:06.323+0530","caller":"cmd/bin.go:155","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.350} "}
+{"level":"info","time":"2026-07-27T19:50:06.323+0530","caller":"cmd/bin.go:203","msg":"Generating TraceID for tracking request: 01KYHZ4Y0KYXWC62ZBK6CX6VX7 \n"}
+{"level":"debug","time":"2026-07-27T19:50:09.992+0530","caller":"core/lifecycle.go:123","msg":"Setting environment"}
+{"level":"debug","time":"2026-07-27T19:50:10.018+0530","caller":"core/lifecycle.go:126","msg":"Parsing config"}
+{"level":"debug","time":"2026-07-27T19:50:10.021+0530","caller":"yamlconfigmanager/setup.go:725","msg":"Custom location for .hyperexecute.yaml specified. Using: C:\\Users\\eashans\\Desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\hyperexecute.yaml"}
+{"level":"debug","time":"2026-07-27T19:50:10.023+0530","caller":"yamlconfigmanager/setup.go:117","msg":"using hyperexecute config from : C:\\Users\\eashans\\Desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\hyperexecute.yaml"}
+{"level":"debug","time":"2026-07-27T19:50:11.107+0530","caller":"yamlconfigmanager/setup.go:2172","msg":"Autodetecting test type in files of path : C:\\Users\\eashans\\desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample"}
+{"level":"debug","time":"2026-07-27T19:50:11.113+0530","caller":"yamlconfigmanager/setup.go:547","msg":"Tunnel: false"}
+{"level":"info","time":"2026-07-27T19:50:11.113+0530","caller":"models/HypertestYamlConfig.go:992","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-07-27T19:50:11.123+0530","caller":"models/HypertestYamlConfig.go:793","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2026-07-27T19:50:11.125+0530","caller":"models/HypertestYamlConfig.go:853","msg":"Runson:    \u001b[36mlinux\u001b[0m"}
+{"level":"info","time":"2026-07-27T19:50:11.129+0530","caller":"models/HypertestYamlConfig.go:861","msg":"Concurrency:    \u001b[36m2\u001b[0m"}
+{"level":"info","time":"2026-07-27T19:50:11.143+0530","caller":"models/HypertestYamlConfig.go:925","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2026-07-27T19:50:11.146+0530","caller":"models/HypertestYamlConfig.go:1005","msg":""}
+{"level":"debug","time":"2026-07-27T19:50:11.149+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-07-27T19:50:11.168+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"debug","time":"2026-07-27T19:50:15.360+0530","caller":"core/lifecycle.go:398","msg":"Job ID: 65465975-30ab-4e55-b24f-513adffed4d5"}
+{"level":"debug","time":"2026-07-27T19:50:15.360+0530","caller":"core/lifecycle.go:401","msg":"User - eashans, triggered job with ID 65465975-30ab-4e55-b24f-513adffed4d5 from CLI"}
+{"level":"debug","time":"2026-07-27T19:50:15.363+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-07-27T19:50:15.386+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-07-27T19:50:15.435+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-07-27T19:50:15.439+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: C:\\Users\\eashans\\desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample"}
+{"level":"debug","time":"2026-07-27T19:50:17.545+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-07-27T19:50:19.983+0530","caller":"storage/azure.go:60","msg":"Payload size: 8.74 kB, source path C:\\Users\\eashans\\AppData\\Local\\Temp\\git.diff"}
+{"level":"debug","time":"2026-07-27T19:50:20.026+0530","caller":"utils/azcopy.go:133","msg":"Downloading dependency binary ..................."}
+{"level":"debug","time":"2026-07-27T19:50:20.844+0530","caller":"utils/azcopy.go:90","msg":"Downloading dependency to upload files"}
+{"level":"debug","time":"2026-07-27T19:50:24.827+0530","caller":"core/lifecycle.go:555","msg":"Zip file size: 11.17 MB"}
+{"level":"debug","time":"2026-07-27T19:50:24.832+0530","caller":"core/lifecycle.go:565","msg":"Archive location: C:\\Users\\eashans\\desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\hyperexecute-code-65465975-30ab-4e55-b24f-513adffed4d5.zip\n"}
+{"level":"debug","time":"2026-07-27T19:50:24.842+0530","caller":"receptionmanager/setup.go:451","msg":"only one runtime entry detected, mapping it to older yaml format"}
+{"level":"debug","time":"2026-07-27T19:50:24.846+0530","caller":"receptionmanager/setup.go:470","msg":"number of entries in partialreports: 1, switching to new yaml format"}
+{"level":"debug","time":"2026-07-27T19:50:24.850+0530","caller":"receptionmanager/setup.go:221","msg":"policy enforce: feature flag off, skipping enforcement"}
+{"level":"debug","time":"2026-07-27T19:50:24.856+0530","caller":"receptionmanager/setup.go:355","msg":"Uploading yaml : C:\\Users\\eashans\\desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-07-27T19:50:24.856+0530","caller":"storage/azure.go:60","msg":"Payload size: 3.87 kB, source path C:\\Users\\eashans\\desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\.updatedhyperexecute.yaml"}
+{"level":"info","time":"2026-07-27T19:50:35.499+0530","caller":"utils/azcopy.go:108","msg":"✔ Dependency binary downloaded successfully"}
+{"level":"debug","time":"2026-07-27T19:50:35.500+0530","caller":"utils/azcopy.go:184","msg":"returning from fallback"}
+{"level":"debug","time":"2026-07-27T19:50:40.310+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0349\nTotal time taken to upload(min) :0.0334\n, stderr: "}
+{"level":"info","time":"2026-07-27T19:50:40.310+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\eashans\\AppData\\Local\\Temp\\git.diff upload completed in 20.3427563s"}
+{"level":"debug","time":"2026-07-27T19:50:42.857+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0154\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                                \nTotal time taken to upload(min) :0.067\n, stderr: "}
+{"level":"info","time":"2026-07-27T19:50:42.857+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\eashans\\desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\.updatedhyperexecute.yaml upload completed in 18.0013591s"}
+{"level":"debug","time":"2026-07-27T19:50:42.863+0530","caller":"storage/azure.go:60","msg":"Payload size: 11.17 MB, source path C:\\Users\\eashans\\desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\hyperexecute-code-65465975-30ab-4e55-b24f-513adffed4d5.zip"}
+{"level":"debug","time":"2026-07-27T19:50:45.440+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 65465975-30ab-4e55-b24f-513adffed4d5. Fetching from APIs"}
+{"level":"debug","time":"2026-07-27T19:51:15.389+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 1.0464\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 4.7112\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 4.5832\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 4.9787\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 4.4462\r24.9 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 4.1773\r24.9 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.3375\r24.9 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.6202\r24.9 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.6193\r24.9 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.6201\r24.9 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.2237\r24.9 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.3581\r24.9 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.8833\r24.9 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 2.3576\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.6548\nTotal time taken to upload(min) :0.5008\n, stderr: "}
+{"level":"info","time":"2026-07-27T19:51:15.389+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\eashans\\desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\hyperexecute-code-65465975-30ab-4e55-b24f-513adffed4d5.zip upload completed in 32.5264324s"}
+{"level":"debug","time":"2026-07-27T19:51:15.399+0530","caller":"core/lifecycle.go:606","msg":"Successfully deleted code archive: C:\\Users\\eashans\\desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\hyperexecute-code-65465975-30ab-4e55-b24f-513adffed4d5.zip\n"}
+{"level":"debug","time":"2026-07-27T19:51:15.412+0530","caller":"storage/azure.go:60","msg":"Payload size: 462 B, source path C:\\Users\\eashans\\Desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\mask-65465975-30ab-4e55-b24f-513adffed4d5.yaml"}
+{"level":"debug","time":"2026-07-27T19:51:17.419+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 65465975-30ab-4e55-b24f-513adffed4d5. Fetching from APIs"}
+{"level":"debug","time":"2026-07-27T19:51:19.154+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0018\nTotal time taken to upload(min) :0.0335\n, stderr: "}
+{"level":"info","time":"2026-07-27T19:51:19.154+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\eashans\\Desktop\\HyperExecute\\k6\\hyperexecute-k6-browser-sample\\mask-65465975-30ab-4e55-b24f-513adffed4d5.yaml upload completed in 3.7426847s"}
+{"level":"info","time":"2026-07-27T19:51:20.610+0530","caller":"jobmanager/sse_setup.go:86","msg":"\nJob 65465975-30ab-4e55-b24f-513adffed4d5 has INITIATED"}
+{"level":"info","time":"2026-07-27T19:51:20.630+0530","caller":"jobmanager/manager.go:145","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=65465975-30ab-4e55-b24f-513adffed4d5\n"}
+{"level":"debug","time":"2026-07-27T19:51:21.614+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-550422-1785162079840669790DNM"}
+{"level":"debug","time":"2026-07-27T19:51:21.614+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-550422-1785162079840669790DNM"}
+{"level":"debug","time":"2026-07-27T19:51:21.614+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-550422-1785162079845970612BBS"}
+{"level":"debug","time":"2026-07-27T19:51:21.614+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-550422-1785162079845970612BBS"}
+{"level":"info","time":"2026-07-27T19:51:45.503+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  setup-runtime (2s)\n"}
+{"level":"info","time":"2026-07-27T19:51:45.510+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  setup-runtime (2s)\n"}
+{"level":"info","time":"2026-07-27T19:51:45.670+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  pre (1s)\n"}
+{"level":"info","time":"2026-07-27T19:51:45.793+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  pre (1s)\n"}
+{"level":"info","time":"2026-07-27T19:51:45.824+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  discovery (0s)\n"}
+{"level":"info","time":"2026-07-27T19:51:45.840+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  discovery (0s)\n"}
+{"level":"info","time":"2026-07-27T19:52:04.092+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  tests/test2.js (10s)\n"}
+{"level":"info","time":"2026-07-27T19:52:13.101+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  tests/test1.js (19s)\n"}
+{"level":"info","time":"2026-07-27T19:52:20.089+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  tests/test3.js (7s)\n"}
+{"level":"debug","time":"2026-07-27T19:52:22.271+0530","caller":"jobmanager/sse_setup.go:134","msg":"\n\nJob status"}
+{"level":"info","time":"2026-07-27T19:52:23.054+0530","caller":"jobmanager/JobSummaryManager.go:54","msg":"\n COMPLETED \n"}
+{"level":"info","time":"2026-07-27T19:52:23.070+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Test Execution Time:                  26s"}
+{"level":"info","time":"2026-07-27T19:52:23.072+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Job Duration Time:                    37s"}
+{"level":"info","time":"2026-07-27T19:52:23.072+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Tasks:                          2"}
+{"level":"info","time":"2026-07-27T19:52:23.072+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Cumulative Time Consumed:             58s"}
+{"level":"info","time":"2026-07-27T19:52:23.073+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Stages:                         7"}
+{"level":"info","time":"2026-07-27T19:52:23.077+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass discovery stage percentage:      100.00%"}
+{"level":"info","time":"2026-07-27T19:52:23.077+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed discovery stage percentage:    0.00%"}
+{"level":"info","time":"2026-07-27T19:52:23.077+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass pre stage percentage:            100.00%"}
+{"level":"info","time":"2026-07-27T19:52:23.078+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed pre stage percentage:          0.00%"}
+{"level":"info","time":"2026-07-27T19:52:23.081+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass test stage percentage:           100.00%"}
+{"level":"info","time":"2026-07-27T19:52:23.082+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed test stage percentage:         0.00%"}
+{"level":"info","time":"2026-07-27T19:52:23.086+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass post stage percentage:           0.00%"}
+{"level":"info","time":"2026-07-27T19:52:23.089+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed post stage percentage:         0.00%"}
+{"level":"info","time":"2026-07-27T19:52:23.090+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed Tasks:                         0"}
+{"level":"info","time":"2026-07-27T19:52:23.091+0530","caller":"jobmanager/JobSummaryManager.go:58","msg":""}
+{"level":"debug","time":"2026-07-27T19:52:23.117+0530","caller":"core/lifecycle.go:822","msg":"Context canceled"}
+{"level":"info","time":"2026-07-27T19:52:23.117+0530","caller":"core/lifecycle.go:825","msg":"Stopping pipeline gracefully"}
+{"level":"info","time":"2026-07-27T19:52:23.121+0530","caller":"jobmanager/manager.go:145","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=65465975-30ab-4e55-b24f-513adffed4d5\n"}
+{"level":"debug","time":"2026-07-27T19:52:23.122+0530","caller":"core/lifecycle.go:75","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-07-27T19:52:23.122+0530","caller":"core/lifecycle.go:76","msg":"Waiting for the goroutines to exit"}
+{"level":"info","time":"2026-07-27T19:52:23.122+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-07-27T19:52:23.124+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"debug","time":"2026-07-27T19:52:23.125+0530","caller":"core/lifecycle.go:79","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-07-27T19:52:23.129+0530","caller":"cmd/bin.go:362","msg":"main: all goroutines have finished."}

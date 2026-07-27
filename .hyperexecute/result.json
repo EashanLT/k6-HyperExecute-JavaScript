@@ -1,0 +1,158 @@
+{
+    "id": "65465975-30ab-4e55-b24f-513adffed4d5",
+    "created_at": "2026-07-27T14:20:14Z",
+    "update_at": "2026-07-27T14:22:18Z",
+    "global_timeout": 90,
+    "tunnel_name": "",
+    "start_time": "2026-07-27T14:21:41Z",
+    "end_time": "2026-07-27T14:22:18Z",
+    "summary": {
+        "total_time": 37000000000,
+        "execution_time": 37000000000,
+        "total_tasks": 2,
+        "build_time_consumed": 58000000000,
+        "jobTestExecutionTime": "26s",
+        "failed_tasks": 0,
+        "total_stage_info": {
+            "prerun": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 2
+            },
+            "scenario": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 3
+            },
+            "test_discovery": {
+                "StageFailedPercent": 0,
+                "StagePassPercent": 100,
+                "TotalStage": 2
+            }
+        },
+        "status": "completed",
+        "job_link": "https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=65465975-30ab-4e55-b24f-513adffed4d5"
+    },
+    "tasks": [
+        {
+            "id": "HYPL-550422-1785162079840669790DNM",
+            "os": "linux",
+            "status": "completed",
+            "remark": "completed",
+            "debug": false,
+            "created_at": "2026-07-27T14:21:19Z",
+            "update_at": "2026-07-27T14:22:18Z",
+            "start_time": "2026-07-27T14:21:41Z",
+            "end_time": "2026-07-27T14:22:18Z",
+            "group_number": 1,
+            "stages": [
+                {
+                    "id": "f64deb80-5e44-41b8-bb2d-ec3f0571db29",
+                    "type": "prerun",
+                    "status": "completed",
+                    "name": "pre",
+                    "iteration": 0,
+                    "link": "pre.log",
+                    "created_at": "2026-07-27T14:21:44Z",
+                    "started_at": "2026-07-27T14:21:43Z",
+                    "updated_at": "2026-07-27T14:21:43Z",
+                    "order": 2,
+                    "task_number": 1
+                },
+                {
+                    "id": "c902e77b-edad-4d7c-b9f7-12586a661a96",
+                    "type": "test_discovery",
+                    "status": "completed",
+                    "name": "discovery",
+                    "iteration": 0,
+                    "link": "discovery.log",
+                    "created_at": "2026-07-27T14:21:44Z",
+                    "started_at": "2026-07-27T14:21:44Z",
+                    "updated_at": "2026-07-27T14:21:44Z",
+                    "order": 3,
+                    "task_number": 1
+                },
+                {
+                    "id": "d37b08db-101e-44ab-bb9d-088bba052edb",
+                    "type": "scenario",
+                    "status": "completed",
+                    "name": "tests/test1.js",
+                    "iteration": 0,
+                    "link": "command.1.0.log",
+                    "created_at": "2026-07-27T14:21:44Z",
+                    "started_at": "2026-07-27T14:21:52Z",
+                    "updated_at": "2026-07-27T14:22:11Z",
+                    "order": 4,
+                    "task_number": 1
+                },
+                {
+                    "id": "4b66b2b3-b82c-4747-8cd4-723d58204528",
+                    "type": "scenario",
+                    "status": "completed",
+                    "name": "tests/test3.js",
+                    "iteration": 0,
+                    "link": "command.2.0.log",
+                    "created_at": "2026-07-27T14:21:44Z",
+                    "started_at": "2026-07-27T14:22:11Z",
+                    "updated_at": "2026-07-27T14:22:18Z",
+                    "order": 5,
+                    "task_number": 1
+                }
+            ]
+        },
+        {
+            "id": "HYPL-550422-1785162079845970612BBS",
+            "os": "linux",
+            "status": "completed",
+            "remark": "completed",
+            "debug": false,
+            "created_at": "2026-07-27T14:21:19Z",
+            "update_at": "2026-07-27T14:22:02Z",
+            "start_time": "2026-07-27T14:21:41Z",
+            "end_time": "2026-07-27T14:22:02Z",
+            "group_number": 2,
+            "stages": [
+                {
+                    "id": "02ab5610-a99a-4be2-ad95-c3f755ae796d",
+                    "type": "prerun",
+                    "status": "completed",
+                    "name": "pre",
+                    "iteration": 0,
+                    "link": "pre.log",
+                    "created_at": "2026-07-27T14:21:44Z",
+                    "started_at": "2026-07-27T14:21:43Z",
+                    "updated_at": "2026-07-27T14:21:43Z",
+                    "order": 2,
+                    "task_number": 2
+                },
+                {
+                    "id": "3bc8edb4-6e7c-4044-9e05-bcdfc2bb2a82",
+                    "type": "test_discovery",
+                    "status": "completed",
+                    "name": "discovery",
+                    "iteration": 0,
+                    "link": "discovery.log",
+                    "created_at": "2026-07-27T14:21:44Z",
+                    "started_at": "2026-07-27T14:21:44Z",
+                    "updated_at": "2026-07-27T14:21:44Z",
+                    "order": 3,
+                    "task_number": 2
+                },
+                {
+                    "id": "b6eb1492-684f-4c70-b7f8-c839765b2f82",
+                    "type": "scenario",
+                    "status": "completed",
+                    "name": "tests/test2.js",
+                    "iteration": 0,
+                    "link": "command.1.0.log",
+                    "created_at": "2026-07-27T14:21:44Z",
+                    "started_at": "2026-07-27T14:21:52Z",
+                    "updated_at": "2026-07-27T14:22:02Z",
+                    "order": 4,
+                    "task_number": 2
+                }
+            ]
+        }
+    ],
+    "test_ids": null
+}
